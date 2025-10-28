@@ -1,0 +1,20 @@
+<div class="main">
+<div id="ScreenArea">
+    <div id="GameBar" oncontextmenu="return false" style="user-select: none">
+        <div id="ScoreDiv">{{score}}</div>
+        <div id="SmileDiv" (contextmenu)="Angrysmile()" (click)="ResetGame()">{{smile}}</div>
+        <div id="TimerDiv">{{fmcounter + "" + mcounter + " : " + pcounter + "" + counter}}</div>
+    </div>
+    <div id="GameArea" oncontextmenu="return false" style="user-select: none">
+        <table>
+            <tr *ngFor="let y of multi; index as indexY">
+                <td *ngFor="let x of y; index as indexX" (contextmenu)="PlaceFlags(indexY, indexX)" (click)="ClickCell(indexY, indexX)" [style.background-color]="ChangeCellBackgroundColor(indexY, indexX)" [style.color]="ChangeCellNumberColor(indexY, indexX)" (click)="winClick()">{{x}}</td>
+            </tr>
+        </table>
+    </div>
+</div>
+</div>
+
+ 
+
+

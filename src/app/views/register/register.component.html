@@ -1,0 +1,28 @@
+<!-- <div id="MainRegisterDiv">
+    <div id="TitleDiv">
+        <p>Register</p>
+    </div>
+    <form [formGroup]="profileForm">
+    <input type="text" id="first-name" placeholder="Username" formControlName="firstName">
+    <input id="last-name" type="password" formControlName="lastName" placeholder="Password">
+    <button id="RegisterButton" type="submit" [disabled]="!profileForm.valid" routerLink="/login"><p>Register</p></button>
+    </form>
+</div> -->
+
+<div id="MainRegisterDiv">
+    <div id="TitleDiv">
+        <p>Register</p>
+    </div>
+    <form id="Form" [formGroup]="profileForm">
+    <input type="text" id="username" formControlName="username" placeholder="Username">
+    <input type="password" id="password" formControlName="password" placeholder="Password">
+    <div (click)="register()" id="RegisterButton"><p>Register</p></div>
+    </form>
+</div>
+
+
+   
+    
+  
+   
+   

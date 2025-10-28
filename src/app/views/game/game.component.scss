@@ -1,0 +1,93 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap');
+
+
+.main{
+    width: auto;
+    height: 600px;
+}
+
+#GameArea{
+    width: auto;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+    box-shadow: 10px 10px grey;
+}
+
+#GameBar{
+
+
+    width: auto;
+    height: auto;
+    background-color: rgb(255, 255, 255);
+    border-radius: 10px;
+
+    margin-bottom: 40px;
+
+    box-shadow: 10px 10px grey;
+
+    display: flex;
+    flex-direction: row;
+}
+
+#ScreenArea{
+    display: flex;
+    align-items: center;
+    flex-direction: column;   
+}
+
+#GameBar div{
+    width: 200px;
+    height: 100px;
+}
+
+table{
+    height: auto;
+    width: auto;
+
+    padding: 15px;
+}
+table, td{
+    border-radius: 10px;
+}
+td{
+    width: 35px;
+    height: 35px;
+    background-color: rgb(170, 170, 170);
+    text-align: center;
+
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    text-shadow: 
+    -1px -1px 0 #000,
+    1px -1px 0 #000,
+    -1px 1px 0 #000,
+    1px 1px 0 #000;
+}
+td:hover{
+    background-color: rgb(135, 135, 135);
+}
+td:active{
+    transform: scale(1.1);
+    transition: 100ms;
+}
+
+#TimerDiv,#ScoreDiv,#SmileDiv{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: xx-large;
+
+    cursor: pointer;
+}
+
+.noClickable{
+    pointer-events:none;
+}
+.clickable{
+    pointer-events:initial;
+
+}
+
+

@@ -1,0 +1,102 @@
+#MainScoreboardDiv{
+    height: 600px;
+    width: 550px;
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    box-shadow: 15px 15px grey;
+}
+#MainScoreboardDiv input{
+    height: 40px;
+    width: 300px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background-color: #9b9b9ba9;
+    
+    text-align: center;
+
+    margin: 20px;
+
+    box-shadow: 6px 6px rgb(83, 83, 83);
+}
+
+#ButtonsDiv{
+    width: 350px;
+    height: 100px;
+
+    display: flex;
+    justify-content: space-between;
+
+}
+#ButtonsDiv p{
+    text-align: center;
+}
+
+.Button{
+    width: 100px;
+    height: 40px;
+    background-color: #9b9b9ba9;
+    border-radius: 5px;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    margin-top: 40px;
+
+    box-shadow: 5px 5px rgb(83, 83, 83);
+}
+.Button:active{
+    transform: translateY(2px);
+}
+.Button:hover{
+    background-color: #cacacaa9;
+    cursor: pointer;
+}
+
+#ScoreboardDiv{
+    text-align: center;
+}
+#TitleScoreboard{
+    font-size: 80px;
+    margin: 10px;
+    margin-bottom: 40px;
+}
+
+#TextRegister:hover{
+    color: #686868a9;
+    cursor: pointer;
+}
+
+input:hover{
+    cursor: pointer;
+}
+
+#ResultDiv{
+    width: 520px;
+    height: 270px;
+
+    background-color: rgba(0, 255, 255, 0);
+    border: 2px solid black;
+    border-radius: 5px;
+
+    overflow-y: scroll;
+
+    text-align: center;
+}
+
+#ResultDiv p{
+    font-size: 20px;
+}

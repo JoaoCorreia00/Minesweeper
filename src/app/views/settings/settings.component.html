@@ -1,0 +1,17 @@
+<div id="MainLoginDiv">
+    <div id="TitleDiv">
+        <p id="TitleLogin">Settings</p>
+    </div>
+    <div id="GameSettings">
+        <select [(ngModel)]="settings" name="difficulty" id="GameSettingsDifficulty">
+            <option value="easy">Easy</option>
+            <option value="medium">Medium</option>
+            <option value="hard">Hard</option>
+            <option value="custom">Custom</option>
+        </select>
+        <input [ngClass]="isCustom() ? 'custom' : 'nocustom'" [(ngModel)]="ncolums" type="number" placeholder="Number of Columns">
+        <input [ngClass]="isCustom() ? 'custom' : 'nocustom'" [(ngModel)]="nrows" type="number" placeholder="Number of Rows">
+        <input [ngClass]="isCustom() ? 'custom' : 'nocustom'" [(ngModel)]="nbombs" type="number" placeholder="Number of Bombs">
+    </div>  
+    <div id="LoginButton"  (click)="send()"><p>Play!</p></div>
+</div>

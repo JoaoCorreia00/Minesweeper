@@ -1,0 +1,20 @@
+<div id="MainScoreboardDiv">
+    <div id="ScoreboardDiv">
+        <p id="TitleScoreboard">Scoreboard</p>
+    </div>
+    <div id="ResultDiv">
+
+        <p>Current user: {{username}}</p>
+
+        <ng-container *ngFor="let score of scores; index as i">
+            <p>{{"Score: " + score + " | "}}
+            {{"Date: "+ dates[i]}}</p>
+         </ng-container>
+        
+    </div>
+    <div id="ButtonsDiv">
+        <div class="Button" routerLink="/game"><p>Play Again</p></div>
+        <div class="Button" routerLink="/settings"><p>Back to Settings</p></div>
+        <div class="Button" routerLink="/login"><p>Change user</p></div>
+    </div>
+</div>

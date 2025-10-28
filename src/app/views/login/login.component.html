@@ -1,0 +1,19 @@
+<!-- <div id="MainLoginDiv">
+    <div id="TitleDiv">
+        <p id="TitleLogin">Login</p>
+        <p id="TextRegister" routerLink="/register">Don't have a login? Register here</p>
+    </div>
+    <input type="text" id="username" placeholder="Username">
+    <input type="text" id="password" placeholder="Password">
+    <div id="LoginButton" routerLink="/settings"><p>Login</p></div>
+</div> -->
+
+<div id="MainLoginDiv">
+    <div id="TitleDiv">
+        <p id="TitleLogin">Login</p>
+        <p id="TextRegister" routerLink="/register">Don't have a login? Register here</p>
+    </div>
+    <input [(ngModel)]="username" type="text" id="username" placeholder="Username" autocomplete="off">
+    <input [(ngModel)]="password" type="password" id="password" placeholder="Password" autocomplete="off">
+    <div id="LoginButton" (click)="login(username, password)"><p>Login</p></div>
+</div>

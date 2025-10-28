@@ -1,0 +1,107 @@
+#MainLoginDiv{
+    height: 600px;
+    width: 550px;
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    box-shadow: 15px 15px grey;
+}
+#MainLoginDiv input{
+    height: 40px;
+    width: 300px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background-color: #9b9b9ba9;
+    
+    text-align: center;
+
+    margin: 20px;
+
+    box-shadow: 6px 6px rgb(83, 83, 83);
+}
+
+select{
+    height: 40px;
+    width: 300px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background-color: #9b9b9ba9;
+    
+    text-align: center;
+
+    margin: 20px;
+
+    box-shadow: 6px 6px rgb(83, 83, 83);
+
+    cursor: pointer;
+
+}
+
+#LoginButton{
+    width: 100px;
+    height: 40px;
+    background-color: #9b9b9ba9;
+    border-radius: 5px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+
+    margin-top: 40px;
+
+    box-shadow: 5px 5px rgb(83, 83, 83);
+}
+#LoginButton:active{
+    transform: translateY(2px);
+}
+#LoginButton:hover{
+    background-color: #cacacaa9;
+    cursor: pointer;
+}
+
+#TitleDiv{
+    text-align: center;
+    margin-bottom: 20px;
+}
+#TitleLogin{
+    font-size: 80px;
+    margin: 10px;
+    margin-bottom: 40px;
+}
+
+#TextRegister:hover{
+    color: #686868a9;
+    cursor: pointer;
+}
+
+input:hover{
+    cursor: pointer;
+    transform: scale(1.02);
+}
+
+.nocustom{
+    display: none;
+}
+
+.custom{
+    display: block;
+}
+
+p{
+    font-size: small;
+    margin-left: 20px;
+    margin-right: 20px;
+}

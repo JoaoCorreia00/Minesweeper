@@ -1,0 +1,75 @@
+#MainRegisterDiv{
+    height: 600px;
+    width: 550px;
+
+    background-color: rgb(255, 255, 255);
+    border-radius: 15px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+
+    box-shadow: 15px 15px grey;
+}
+#MainRegisterDiv input{
+    height: 40px;
+    width: 300px;
+
+    border: 0;
+    border-radius: 5px;
+
+    background-color: #9b9b9ba9;
+    
+    text-align: center;
+
+    margin: 20px;
+
+    box-shadow: 6px 6px rgb(83, 83, 83);
+}
+
+#Form
+{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+#RegisterButton{
+    width: 100px;
+    height: 40px;
+    background-color: #9b9b9ba9;
+    border-radius: 5px;
+    
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: small;
+
+    margin-top: 40px;
+
+    box-shadow: 5px 5px rgb(83, 83, 83);
+}
+#RegisterButton:active{
+    transform: translateY(2px);
+}
+#RegisterButton:hover{
+    background-color: #cacacaa9;
+    cursor: pointer;
+}
+
+#TitleDiv{
+    font-size: 80px;
+    margin: 10px;
+}
+#TitleDiv p{
+    margin: 10px;
+    margin-bottom: 60px;
+}
+
+input{
+    cursor: pointer;
+}
